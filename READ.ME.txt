@@ -1,0 +1,24 @@
+This software has been created to allow users to play old clients of ROBLOX™. Please note that I am not the creator or developer of any of the code in the original client files. The only components that I have personally developed are the robust.exe, associated .dll files, and other custom elements for the software.
+
+Copyright Notice
+
+ROBLOX™ is a trademark of ROBLOX Corporation. I do not claim ownership of any of the code, assets, or content within the original ROBLOX™ clients. All rights to the original software, game code, and assets belong to ROBLOX Corporation.
+
+Credits
+
+ROBLOX™ Corporation – All credits for the original client code, assets, and intellectual property.
+
+voltbeta_offcial/Aclin – Creator of robust.exe, custom .dll files, and other supporting software for running old ROBLOX™ clients.
+
+License and Use
+
+This software is for personal use only. No part of the original ROBLOX™ client code is modified or redistributed in a way that violates ROBLOX™'s terms of service. By using this software, you agree to not use it for any commercial purposes or to redistribute the original ROBLOX™ client code.
+
+Please note that the use of this software may still violate ROBLOX™'s Terms of Service, and it is your responsibility to ensure compliance.
+
+Contact Information
+
+If you wish to get in touch with me, feel free to send a friend request on Discord (or ROBLOX). You can reach me directly there for inquiries or discussions regarding this software.
+
+Discord Username: voltbeta_offcial
+ROBLOX Username: Questi0ns1
