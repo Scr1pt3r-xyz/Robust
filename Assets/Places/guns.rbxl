@@ -1,0 +1,927 @@
+<roblox xmlns:xmime="http://www.w3.org/2005/05/xmlmime" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.roblox.com/roblox.xsd" version="4">
+	<External>null</External>
+	<External>nil</External>
+	<Item class="Workspace" referent="RBX0">
+		<Properties>
+			<token name="Controller">0</token>
+			<bool name="ControllerFlagShown">true</bool>
+			<Ref name="CurrentCamera">RBX1</Ref>
+			<CoordinateFrame name="ModelInPrimary">
+				<X>0</X>
+				<Y>0</Y>
+				<Z>0</Z>
+				<R00>1</R00>
+				<R01>0</R01>
+				<R02>0</R02>
+				<R10>0</R10>
+				<R11>1</R11>
+				<R12>0</R12>
+				<R20>0</R20>
+				<R21>0</R21>
+				<R22>1</R22>
+			</CoordinateFrame>
+			<string name="Name">Workspace</string>
+			<Ref name="PrimaryPart">RBX2</Ref>
+			<bool name="archivable">true</bool>
+		</Properties>
+		<Item class="Camera" referent="RBX1">
+			<Properties>
+				<Ref name="CameraSubject">null</Ref>
+				<token name="CameraType">0</token>
+				<CoordinateFrame name="CoordinateFrame">
+					<X>9.11640072</X>
+					<Y>9.24209499</Y>
+					<Z>-15.465414</Z>
+					<R00>-0.833596766</R00>
+					<R01>-0.135282576</R01>
+					<R02>0.535551429</R02>
+					<R10>7.4505806e-009</R10>
+					<R11>0.969545484</R11>
+					<R12>0.244911373</R12>
+					<R20>-0.552373648</R20>
+					<R21>0.204157293</R21>
+					<R22>-0.808209956</R22>
+				</CoordinateFrame>
+				<CoordinateFrame name="Focus">
+					<X>-1.594643</X>
+					<Y>4.34385967</Y>
+					<Z>0.698812723</Z>
+					<R00>-0.833596706</R00>
+					<R01>-0.135282576</R01>
+					<R02>0.535551369</R02>
+					<R10>9.5273478e-010</R10>
+					<R11>0.969545543</R11>
+					<R12>0.244911343</R12>
+					<R20>-0.552373648</R20>
+					<R21>0.204157293</R21>
+					<R22>-0.808209896</R22>
+				</CoordinateFrame>
+				<string name="Name">Camera</string>
+				<bool name="archivable">true</bool>
+			</Properties>
+		</Item>
+		<Item class="Part" referent="RBX2">
+			<Properties>
+				<bool name="Anchored">true</bool>
+				<float name="BackParamA">-0.5</float>
+				<float name="BackParamB">0.5</float>
+				<token name="BackSurface">0</token>
+				<token name="BackSurfaceInput">0</token>
+				<float name="BottomParamA">-0.5</float>
+				<float name="BottomParamB">0.5</float>
+				<token name="BottomSurface">4</token>
+				<token name="BottomSurfaceInput">0</token>
+				<int name="BrickColor">28</int>
+				<CoordinateFrame name="CFrame">
+					<X>0</X>
+					<Y>0.600000024</Y>
+					<Z>0</Z>
+					<R00>1</R00>
+					<R01>0</R01>
+					<R02>0</R02>
+					<R10>0</R10>
+					<R11>1</R11>
+					<R12>0</R12>
+					<R20>0</R20>
+					<R21>0</R21>
+					<R22>1</R22>
+				</CoordinateFrame>
+				<bool name="CanCollide">true</bool>
+				<bool name="CastsShadows">true</bool>
+				<token name="Controller">0</token>
+				<bool name="ControllerFlagShown">true</bool>
+				<bool name="Cullable">true</bool>
+				<bool name="DraggingV1">false</bool>
+				<float name="Elasticity">0.5</float>
+				<token name="FormFactor">1</token>
+				<float name="Friction">0.300000012</float>
+				<float name="FrontParamA">-0.5</float>
+				<float name="FrontParamB">0.5</float>
+				<token name="FrontSurface">0</token>
+				<token name="FrontSurfaceInput">0</token>
+				<float name="LeftParamA">-0.5</float>
+				<float name="LeftParamB">0.5</float>
+				<token name="LeftSurface">0</token>
+				<token name="LeftSurfaceInput">0</token>
+				<bool name="Locked">false</bool>
+				<string name="Name">Part</string>
+				<float name="Reflectance">0</float>
+				<float name="RightParamA">-0.5</float>
+				<float name="RightParamB">0.5</float>
+				<token name="RightSurface">0</token>
+				<token name="RightSurfaceInput">0</token>
+				<Vector3 name="RotVelocity">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</Vector3>
+				<float name="TopParamA">-0.5</float>
+				<float name="TopParamB">0.5</float>
+				<token name="TopSurface">3</token>
+				<token name="TopSurfaceInput">0</token>
+				<float name="Transparency">0</float>
+				<Vector3 name="Velocity">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</Vector3>
+				<bool name="archivable">true</bool>
+				<token name="shape">1</token>
+				<Vector3 name="size">
+					<X>512</X>
+					<Y>1.20000005</Y>
+					<Z>512</Z>
+				</Vector3>
+			</Properties>
+		</Item>
+		<Item class="Model" referent="RBX3">
+			<Properties>
+				<token name="Controller">0</token>
+				<bool name="ControllerFlagShown">true</bool>
+				<CoordinateFrame name="ModelInPrimary">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+					<R00>1</R00>
+					<R01>0</R01>
+					<R02>0</R02>
+					<R10>0</R10>
+					<R11>1</R11>
+					<R12>0</R12>
+					<R20>0</R20>
+					<R21>0</R21>
+					<R22>1</R22>
+				</CoordinateFrame>
+				<string name="Name">Model</string>
+				<Ref name="PrimaryPart">RBX4</Ref>
+				<bool name="archivable">true</bool>
+			</Properties>
+			<Item class="Part" referent="RBX4">
+				<Properties>
+					<bool name="Anchored">false</bool>
+					<float name="BackParamA">-0.5</float>
+					<float name="BackParamB">0.5</float>
+					<token name="BackSurface">0</token>
+					<token name="BackSurfaceInput">0</token>
+					<float name="BottomParamA">-0.5</float>
+					<float name="BottomParamB">0.5</float>
+					<token name="BottomSurface">4</token>
+					<token name="BottomSurfaceInput">0</token>
+					<int name="BrickColor">24</int>
+					<CoordinateFrame name="CFrame">
+						<X>0</X>
+						<Y>5.70000029</Y>
+						<Z>-0.5</Z>
+						<R00>-1</R00>
+						<R01>0</R01>
+						<R02>0</R02>
+						<R10>0</R10>
+						<R11>1</R11>
+						<R12>0</R12>
+						<R20>0</R20>
+						<R21>0</R21>
+						<R22>-1</R22>
+					</CoordinateFrame>
+					<bool name="CanCollide">true</bool>
+					<bool name="CastsShadows">true</bool>
+					<token name="Controller">0</token>
+					<bool name="ControllerFlagShown">true</bool>
+					<bool name="Cullable">true</bool>
+					<bool name="DraggingV1">false</bool>
+					<float name="Elasticity">0.5</float>
+					<token name="FormFactor">0</token>
+					<float name="Friction">0.300000012</float>
+					<float name="FrontParamA">-0.5</float>
+					<float name="FrontParamB">0.5</float>
+					<token name="FrontSurface">0</token>
+					<token name="FrontSurfaceInput">0</token>
+					<float name="LeftParamA">-0.5</float>
+					<float name="LeftParamB">0.5</float>
+					<token name="LeftSurface">0</token>
+					<token name="LeftSurfaceInput">0</token>
+					<bool name="Locked">true</bool>
+					<string name="Name">Head</string>
+					<float name="Reflectance">0</float>
+					<float name="RightParamA">-0.5</float>
+					<float name="RightParamB">0.5</float>
+					<token name="RightSurface">0</token>
+					<token name="RightSurfaceInput">0</token>
+					<Vector3 name="RotVelocity">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<float name="TopParamA">-0.5</float>
+					<float name="TopParamB">0.5</float>
+					<token name="TopSurface">0</token>
+					<token name="TopSurfaceInput">0</token>
+					<float name="Transparency">0</float>
+					<Vector3 name="Velocity">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<bool name="archivable">true</bool>
+					<token name="shape">1</token>
+					<Vector3 name="size">
+						<X>2</X>
+						<Y>1</Y>
+						<Z>1</Z>
+					</Vector3>
+				</Properties>
+				<Item class="SpecialMesh" referent="RBX5">
+					<Properties>
+						<Content name="MeshId"><null></null></Content>
+						<token name="MeshType">0</token>
+						<string name="Name">Mesh</string>
+						<Vector3 name="Scale">
+							<X>1.25</X>
+							<Y>1.25</Y>
+							<Z>1.25</Z>
+						</Vector3>
+						<Content name="TextureId"><null></null></Content>
+						<Vector3 name="VertexColor">
+							<X>1</X>
+							<Y>1</Y>
+							<Z>1</Z>
+						</Vector3>
+						<bool name="archivable">true</bool>
+					</Properties>
+				</Item>
+				<Item class="Decal" referent="RBX6">
+					<Properties>
+						<token name="Face">5</token>
+						<string name="Name">face</string>
+						<float name="Shiny">20</float>
+						<float name="Specular">0</float>
+						<Content name="Texture"><url>rbxasset://textures\face.png</url></Content>
+						<bool name="archivable">true</bool>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="Part" referent="RBX7">
+				<Properties>
+					<bool name="Anchored">false</bool>
+					<float name="BackParamA">-0.5</float>
+					<float name="BackParamB">0.5</float>
+					<token name="BackSurface">0</token>
+					<token name="BackSurfaceInput">0</token>
+					<float name="BottomParamA">-0.5</float>
+					<float name="BottomParamB">0.5</float>
+					<token name="BottomSurface">4</token>
+					<token name="BottomSurfaceInput">0</token>
+					<int name="BrickColor">23</int>
+					<CoordinateFrame name="CFrame">
+						<X>0</X>
+						<Y>4.20000029</Y>
+						<Z>-0.5</Z>
+						<R00>-1</R00>
+						<R01>0</R01>
+						<R02>-0</R02>
+						<R10>-0</R10>
+						<R11>1</R11>
+						<R12>-0</R12>
+						<R20>-0</R20>
+						<R21>0</R21>
+						<R22>-1</R22>
+					</CoordinateFrame>
+					<bool name="CanCollide">true</bool>
+					<bool name="CastsShadows">true</bool>
+					<token name="Controller">0</token>
+					<bool name="ControllerFlagShown">true</bool>
+					<bool name="Cullable">true</bool>
+					<bool name="DraggingV1">false</bool>
+					<float name="Elasticity">0.5</float>
+					<token name="FormFactor">0</token>
+					<float name="Friction">0.300000012</float>
+					<float name="FrontParamA">-0.5</float>
+					<float name="FrontParamB">0.5</float>
+					<token name="FrontSurface">0</token>
+					<token name="FrontSurfaceInput">0</token>
+					<float name="LeftParamA">0</float>
+					<float name="LeftParamB">0</float>
+					<token name="LeftSurface">2</token>
+					<token name="LeftSurfaceInput">0</token>
+					<bool name="Locked">true</bool>
+					<string name="Name">Torso</string>
+					<float name="Reflectance">0</float>
+					<float name="RightParamA">0</float>
+					<float name="RightParamB">0</float>
+					<token name="RightSurface">2</token>
+					<token name="RightSurfaceInput">0</token>
+					<Vector3 name="RotVelocity">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<float name="TopParamA">-0.5</float>
+					<float name="TopParamB">0.5</float>
+					<token name="TopSurface">3</token>
+					<token name="TopSurfaceInput">0</token>
+					<float name="Transparency">0</float>
+					<Vector3 name="Velocity">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<bool name="archivable">true</bool>
+					<token name="shape">1</token>
+					<Vector3 name="size">
+						<X>2</X>
+						<Y>2</Y>
+						<Z>1</Z>
+					</Vector3>
+				</Properties>
+				<Item class="Decal" referent="RBX8">
+					<Properties>
+						<token name="Face">5</token>
+						<string name="Name">roblox</string>
+						<float name="Shiny">20</float>
+						<float name="Specular">0</float>
+						<Content name="Texture" mimeType="image/png"><binary xmime:contentType="image/png">iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAALHRFWHRDcmVhdGlvbiBUaW1l
+AE1vbiAyMSBBcHIgMjAwOCAxNjo0NDo0OCAtMDgwMMFcEAAAAAAHdElNRQfYBBUXLQp5aDOL
+AAAACXBIWXMAAAsSAAALEgHS3X78AAAABGdBTUEAALGPC/xhBQAAABJJREFUeNpjYBgFo2AU
+jAIIAAAEEAABr0WILAAAAABJRU5ErkJggg==</binary></Content>
+						<bool name="archivable">true</bool>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="Part" referent="RBX9">
+				<Properties>
+					<bool name="Anchored">false</bool>
+					<float name="BackParamA">-0.5</float>
+					<float name="BackParamB">0.5</float>
+					<token name="BackSurface">0</token>
+					<token name="BackSurfaceInput">0</token>
+					<float name="BottomParamA">-0.5</float>
+					<float name="BottomParamB">0.5</float>
+					<token name="BottomSurface">4</token>
+					<token name="BottomSurfaceInput">0</token>
+					<int name="BrickColor">24</int>
+					<CoordinateFrame name="CFrame">
+						<X>1.5</X>
+						<Y>4.20000029</Y>
+						<Z>-0.5</Z>
+						<R00>-1</R00>
+						<R01>0</R01>
+						<R02>0</R02>
+						<R10>0</R10>
+						<R11>1</R11>
+						<R12>0</R12>
+						<R20>0</R20>
+						<R21>0</R21>
+						<R22>-1</R22>
+					</CoordinateFrame>
+					<bool name="CanCollide">false</bool>
+					<bool name="CastsShadows">true</bool>
+					<token name="Controller">0</token>
+					<bool name="ControllerFlagShown">true</bool>
+					<bool name="Cullable">true</bool>
+					<bool name="DraggingV1">false</bool>
+					<float name="Elasticity">0.5</float>
+					<token name="FormFactor">0</token>
+					<float name="Friction">0.300000012</float>
+					<float name="FrontParamA">-0.5</float>
+					<float name="FrontParamB">0.5</float>
+					<token name="FrontSurface">0</token>
+					<token name="FrontSurfaceInput">0</token>
+					<float name="LeftParamA">-0.5</float>
+					<float name="LeftParamB">0.5</float>
+					<token name="LeftSurface">0</token>
+					<token name="LeftSurfaceInput">0</token>
+					<bool name="Locked">true</bool>
+					<string name="Name">Left Arm</string>
+					<float name="Reflectance">0</float>
+					<float name="RightParamA">-0.5</float>
+					<float name="RightParamB">0.5</float>
+					<token name="RightSurface">0</token>
+					<token name="RightSurfaceInput">0</token>
+					<Vector3 name="RotVelocity">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<float name="TopParamA">-0.5</float>
+					<float name="TopParamB">0.5</float>
+					<token name="TopSurface">3</token>
+					<token name="TopSurfaceInput">0</token>
+					<float name="Transparency">0</float>
+					<Vector3 name="Velocity">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<bool name="archivable">true</bool>
+					<token name="shape">1</token>
+					<Vector3 name="size">
+						<X>1</X>
+						<Y>2</Y>
+						<Z>1</Z>
+					</Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX10">
+				<Properties>
+					<bool name="Anchored">false</bool>
+					<float name="BackParamA">-0.5</float>
+					<float name="BackParamB">0.5</float>
+					<token name="BackSurface">0</token>
+					<token name="BackSurfaceInput">0</token>
+					<float name="BottomParamA">-0.5</float>
+					<float name="BottomParamB">0.5</float>
+					<token name="BottomSurface">4</token>
+					<token name="BottomSurfaceInput">0</token>
+					<int name="BrickColor">24</int>
+					<CoordinateFrame name="CFrame">
+						<X>-1.5</X>
+						<Y>4.20000029</Y>
+						<Z>-0.5</Z>
+						<R00>-1</R00>
+						<R01>0</R01>
+						<R02>0</R02>
+						<R10>0</R10>
+						<R11>1</R11>
+						<R12>0</R12>
+						<R20>0</R20>
+						<R21>0</R21>
+						<R22>-1</R22>
+					</CoordinateFrame>
+					<bool name="CanCollide">false</bool>
+					<bool name="CastsShadows">true</bool>
+					<token name="Controller">0</token>
+					<bool name="ControllerFlagShown">true</bool>
+					<bool name="Cullable">true</bool>
+					<bool name="DraggingV1">false</bool>
+					<float name="Elasticity">0.5</float>
+					<token name="FormFactor">0</token>
+					<float name="Friction">0.300000012</float>
+					<float name="FrontParamA">-0.5</float>
+					<float name="FrontParamB">0.5</float>
+					<token name="FrontSurface">0</token>
+					<token name="FrontSurfaceInput">0</token>
+					<float name="LeftParamA">-0.5</float>
+					<float name="LeftParamB">0.5</float>
+					<token name="LeftSurface">0</token>
+					<token name="LeftSurfaceInput">0</token>
+					<bool name="Locked">true</bool>
+					<string name="Name">Right Arm</string>
+					<float name="Reflectance">0</float>
+					<float name="RightParamA">-0.5</float>
+					<float name="RightParamB">0.5</float>
+					<token name="RightSurface">0</token>
+					<token name="RightSurfaceInput">0</token>
+					<Vector3 name="RotVelocity">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<float name="TopParamA">-0.5</float>
+					<float name="TopParamB">0.5</float>
+					<token name="TopSurface">3</token>
+					<token name="TopSurfaceInput">0</token>
+					<float name="Transparency">0</float>
+					<Vector3 name="Velocity">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<bool name="archivable">true</bool>
+					<token name="shape">1</token>
+					<Vector3 name="size">
+						<X>1</X>
+						<Y>2</Y>
+						<Z>1</Z>
+					</Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX11">
+				<Properties>
+					<bool name="Anchored">false</bool>
+					<float name="BackParamA">-0.5</float>
+					<float name="BackParamB">0.5</float>
+					<token name="BackSurface">0</token>
+					<token name="BackSurfaceInput">0</token>
+					<float name="BottomParamA">-0.5</float>
+					<float name="BottomParamB">0.5</float>
+					<token name="BottomSurface">0</token>
+					<token name="BottomSurfaceInput">0</token>
+					<int name="BrickColor">119</int>
+					<CoordinateFrame name="CFrame">
+						<X>0.5</X>
+						<Y>2.20000029</Y>
+						<Z>-0.5</Z>
+						<R00>-1</R00>
+						<R01>0</R01>
+						<R02>0</R02>
+						<R10>0</R10>
+						<R11>1</R11>
+						<R12>0</R12>
+						<R20>0</R20>
+						<R21>0</R21>
+						<R22>-1</R22>
+					</CoordinateFrame>
+					<bool name="CanCollide">false</bool>
+					<bool name="CastsShadows">true</bool>
+					<token name="Controller">0</token>
+					<bool name="ControllerFlagShown">true</bool>
+					<bool name="Cullable">true</bool>
+					<bool name="DraggingV1">false</bool>
+					<float name="Elasticity">0.5</float>
+					<token name="FormFactor">0</token>
+					<float name="Friction">0.300000012</float>
+					<float name="FrontParamA">-0.5</float>
+					<float name="FrontParamB">0.5</float>
+					<token name="FrontSurface">0</token>
+					<token name="FrontSurfaceInput">0</token>
+					<float name="LeftParamA">-0.5</float>
+					<float name="LeftParamB">0.5</float>
+					<token name="LeftSurface">0</token>
+					<token name="LeftSurfaceInput">0</token>
+					<bool name="Locked">true</bool>
+					<string name="Name">Left Leg</string>
+					<float name="Reflectance">0</float>
+					<float name="RightParamA">-0.5</float>
+					<float name="RightParamB">0.5</float>
+					<token name="RightSurface">0</token>
+					<token name="RightSurfaceInput">0</token>
+					<Vector3 name="RotVelocity">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<float name="TopParamA">-0.5</float>
+					<float name="TopParamB">0.5</float>
+					<token name="TopSurface">3</token>
+					<token name="TopSurfaceInput">0</token>
+					<float name="Transparency">0</float>
+					<Vector3 name="Velocity">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<bool name="archivable">true</bool>
+					<token name="shape">1</token>
+					<Vector3 name="size">
+						<X>1</X>
+						<Y>2</Y>
+						<Z>1</Z>
+					</Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX12">
+				<Properties>
+					<bool name="Anchored">false</bool>
+					<float name="BackParamA">-0.5</float>
+					<float name="BackParamB">0.5</float>
+					<token name="BackSurface">0</token>
+					<token name="BackSurfaceInput">0</token>
+					<float name="BottomParamA">-0.5</float>
+					<float name="BottomParamB">0.5</float>
+					<token name="BottomSurface">0</token>
+					<token name="BottomSurfaceInput">0</token>
+					<int name="BrickColor">119</int>
+					<CoordinateFrame name="CFrame">
+						<X>-0.5</X>
+						<Y>2.20000029</Y>
+						<Z>-0.5</Z>
+						<R00>-1</R00>
+						<R01>0</R01>
+						<R02>0</R02>
+						<R10>0</R10>
+						<R11>1</R11>
+						<R12>0</R12>
+						<R20>0</R20>
+						<R21>0</R21>
+						<R22>-1</R22>
+					</CoordinateFrame>
+					<bool name="CanCollide">false</bool>
+					<bool name="CastsShadows">true</bool>
+					<token name="Controller">0</token>
+					<bool name="ControllerFlagShown">true</bool>
+					<bool name="Cullable">true</bool>
+					<bool name="DraggingV1">false</bool>
+					<float name="Elasticity">0.5</float>
+					<token name="FormFactor">0</token>
+					<float name="Friction">0.300000012</float>
+					<float name="FrontParamA">-0.5</float>
+					<float name="FrontParamB">0.5</float>
+					<token name="FrontSurface">0</token>
+					<token name="FrontSurfaceInput">0</token>
+					<float name="LeftParamA">-0.5</float>
+					<float name="LeftParamB">0.5</float>
+					<token name="LeftSurface">0</token>
+					<token name="LeftSurfaceInput">0</token>
+					<bool name="Locked">true</bool>
+					<string name="Name">Right Leg</string>
+					<float name="Reflectance">0</float>
+					<float name="RightParamA">-0.5</float>
+					<float name="RightParamB">0.5</float>
+					<token name="RightSurface">0</token>
+					<token name="RightSurfaceInput">0</token>
+					<Vector3 name="RotVelocity">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<float name="TopParamA">-0.5</float>
+					<float name="TopParamB">0.5</float>
+					<token name="TopSurface">3</token>
+					<token name="TopSurfaceInput">0</token>
+					<float name="Transparency">0</float>
+					<Vector3 name="Velocity">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<bool name="archivable">true</bool>
+					<token name="shape">1</token>
+					<Vector3 name="size">
+						<X>1</X>
+						<Y>2</Y>
+						<Z>1</Z>
+					</Vector3>
+				</Properties>
+			</Item>
+			<Item class="Humanoid" referent="RBX13">
+				<Properties>
+					<float name="Health">100</float>
+					<bool name="Jump">false</bool>
+					<float name="MaxHealth">100</float>
+					<string name="Name">Humanoid</string>
+					<bool name="Sit">false</bool>
+					<Vector3 name="TargetPoint">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<Vector3 name="WalkDirection">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<Ref name="WalkToPart">null</Ref>
+					<Vector3 name="WalkToPoint">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<bool name="archivable">true</bool>
+				</Properties>
+			</Item>
+		</Item>
+	</Item>
+	<Item class="RunService" referent="RBX14">
+		<Properties>
+			<string name="Name">Run Service</string>
+			<bool name="archivable">true</bool>
+		</Properties>
+	</Item>
+	<External>RBX15</External>
+	<External>RBX16</External>
+	<Item class="Players" referent="RBX17">
+		<Properties>
+			<int name="MaxPlayers">12</int>
+			<string name="Name">Players</string>
+			<bool name="archivable">true</bool>
+		</Properties>
+	</Item>
+	<Item class="StarterPack" referent="RBX18">
+		<Properties>
+			<string name="Name">StarterPack</string>
+			<bool name="archivable">true</bool>
+		</Properties>
+		<Item class="Tool" referent="RBX19">
+			<Properties>
+				<int name="ActivationState">0</int>
+				<int name="BackendToolState">1</int>
+				<bool name="Enabled">true</bool>
+				<CoordinateFrame name="Grip">
+					<X>0</X>
+					<Y>-0.5</Y>
+					<Z>0</Z>
+					<R00>-1</R00>
+					<R01>0</R01>
+					<R02>0</R02>
+					<R10>0</R10>
+					<R11>1</R11>
+					<R12>0</R12>
+					<R20>0</R20>
+					<R21>0</R21>
+					<R22>-1</R22>
+				</CoordinateFrame>
+				<string name="Name">Gun</string>
+				<Content name="TextureId" mimeType="image/png"><binary xmime:contentType="image/png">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
+umsYNuVt5z8AAAAASUVORK5CYII=</binary></Content>
+				<bool name="archivable">true</bool>
+			</Properties>
+			<Item class="Script" referent="RBX20">
+				<Properties>
+					<bool name="Disabled">false</bool>
+					<Content name="LinkedSource"><null></null></Content>
+					<string name="Name">Script</string>
+					<string name="Source">local gun = script.Parent&#13;&#10;local equip = false&#13;&#10;&#13;&#10;local damage = 25&#13;&#10;&#13;&#10;gun.Equipped:connect(function(m)&#13;&#10;&#9;equip = true&#13;&#10;&#9;m.Button1Down:connect(function()&#13;&#10;&#9;&#9;print(&quot;Shooted!!!&quot;)&#13;&#10;&#9;&#9;local t = m.Target&#13;&#10;&#9;&#9;&#13;&#10;&#9;&#9;if t == nil then return end&#13;&#10;&#9;&#9;&#9;&#13;&#10;&#9;&#9;local parentTarget = t.Parent&#13;&#10;&#13;&#10;&#9;&#9;local hum = parentTarget:FindFirstChild(&quot;Humanoid&quot;)&#13;&#10;&#13;&#10;&#9;&#9;if hum and hum.className == &quot;Humanoid&quot; then&#13;&#10;&#9;&#9;&#9;hum.Health = hum.Health - damage&#13;&#10;&#9;&#9;end&#13;&#10;&#9;end)&#13;&#10;end)&#13;&#10;&#13;&#10;gun.Unequiped:connect(function()&#13;&#10;&#9;equip = false&#13;&#10;end)</string>
+					<bool name="archivable">true</bool>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX21">
+				<Properties>
+					<bool name="Anchored">false</bool>
+					<float name="BackParamA">-0.5</float>
+					<float name="BackParamB">0.5</float>
+					<token name="BackSurface">6</token>
+					<token name="BackSurfaceInput">0</token>
+					<float name="BottomParamA">-0.5</float>
+					<float name="BottomParamB">0.5</float>
+					<token name="BottomSurface">0</token>
+					<token name="BottomSurfaceInput">0</token>
+					<int name="BrickColor">26</int>
+					<CoordinateFrame name="CFrame">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+						<R00>1</R00>
+						<R01>0</R01>
+						<R02>0</R02>
+						<R10>0</R10>
+						<R11>1</R11>
+						<R12>0</R12>
+						<R20>0</R20>
+						<R21>0</R21>
+						<R22>1</R22>
+					</CoordinateFrame>
+					<bool name="CanCollide">false</bool>
+					<bool name="CastsShadows">true</bool>
+					<token name="Controller">0</token>
+					<bool name="ControllerFlagShown">true</bool>
+					<bool name="Cullable">true</bool>
+					<bool name="DraggingV1">false</bool>
+					<float name="Elasticity">0.5</float>
+					<token name="FormFactor">1</token>
+					<float name="Friction">0.300000012</float>
+					<float name="FrontParamA">-0.5</float>
+					<float name="FrontParamB">0.5</float>
+					<token name="FrontSurface">0</token>
+					<token name="FrontSurfaceInput">0</token>
+					<float name="LeftParamA">-0.5</float>
+					<float name="LeftParamB">0.5</float>
+					<token name="LeftSurface">0</token>
+					<token name="LeftSurfaceInput">0</token>
+					<bool name="Locked">false</bool>
+					<string name="Name">Handle</string>
+					<float name="Reflectance">0</float>
+					<float name="RightParamA">-0.5</float>
+					<float name="RightParamB">0.5</float>
+					<token name="RightSurface">0</token>
+					<token name="RightSurfaceInput">0</token>
+					<Vector3 name="RotVelocity">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<float name="TopParamA">-0.5</float>
+					<float name="TopParamB">0.5</float>
+					<token name="TopSurface">0</token>
+					<token name="TopSurfaceInput">0</token>
+					<float name="Transparency">0</float>
+					<Vector3 name="Velocity">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<bool name="archivable">true</bool>
+					<token name="shape">1</token>
+					<Vector3 name="size">
+						<X>1</X>
+						<Y>1.20000005</Y>
+						<Z>2</Z>
+					</Vector3>
+				</Properties>
+			</Item>
+		</Item>
+	</Item>
+	<Item class="SoundService" referent="RBX22">
+		<Properties>
+			<float name="DistanceFactor">10</float>
+			<float name="DopplerScale">1</float>
+			<string name="Name">Soundscape</string>
+			<float name="RolloffScale">1</float>
+			<bool name="archivable">true</bool>
+		</Properties>
+		<External>RBX23</External>
+		<External>RBX24</External>
+		<External>RBX25</External>
+		<External>RBX26</External>
+		<External>RBX27</External>
+		<External>RBX28</External>
+		<External>RBX29</External>
+		<External>RBX30</External>
+		<External>RBX31</External>
+		<External>RBX32</External>
+		<External>RBX33</External>
+		<External>RBX34</External>
+		<External>RBX35</External>
+		<External>RBX36</External>
+	</Item>
+	<Item class="Selection" referent="RBX37">
+		<Properties>
+			<string name="Name">Selection</string>
+			<bool name="archivable">true</bool>
+		</Properties>
+	</Item>
+	<Item class="ControllerService" referent="RBX38">
+		<Properties>
+			<string name="Name">Instance</string>
+			<bool name="archivable">true</bool>
+		</Properties>
+	</Item>
+	<Item class="Lighting" referent="RBX39">
+		<Properties>
+			<Color3 name="BottomAmbientV9">4286220152</Color3>
+			<Color3 name="ClearColor">4278190080</Color3>
+			<float name="GeographicLatitude">41.7332993</float>
+			<string name="Name">Lighting</string>
+			<Color3 name="SpotLightV9">4290822336</Color3>
+			<string name="TimeOfDay">14:00:00</string>
+			<Color3 name="TopAmbientV9">4292006362</Color3>
+			<bool name="archivable">true</bool>
+		</Properties>
+	</Item>
+	<External>RBX40</External>
+	<External>RBX41</External>
+</roblox>
